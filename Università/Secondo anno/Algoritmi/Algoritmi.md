@@ -8,6 +8,8 @@ Teoria:
 - [[Heap Binario.pdf]]
 - [[Alberi Rosso Neri.pdf]]
 - [[Programmazione Dinamica.pdf]]
+- [[Selezione di Attivita.pdf]]
+- [[Zaino e Resto.pdf]]
 Esercizi:
 - [[Dispensa_Esercizi_Ricorsione_2026.pdf]]
 Dispensa Andrea Ghirlando, per la teoria basta questo:

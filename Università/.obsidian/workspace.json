@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 362.3000183105469,
-    "collapsed": true
+    "width": 362.3000183105469
   },
   "right": {
     "id": "13a777c110ecdf37",
@@ -204,8 +203,9 @@
   },
   "active": "6e0257ace8fcd7b8",
   "lastOpenFiles": [
-    "Terzo anno/Fondamenti di analisi dati/Seconda Itinere.pdf",
+    "Secondo anno/Algoritmi/Algoritmi.md",
     "Terzo anno/Fondamenti di analisi dati/Fondamenti di analisi dati.md",
+    "Terzo anno/Fondamenti di analisi dati/Seconda Itinere.pdf",
     "Terzo anno/Fondamenti di analisi dati/Prima Itinere.pdf",
     "Terzo anno/Fondamenti di analisi dati/Teoria/20_pca.pdf",
     "Terzo anno/Fondamenti di analisi dati/Teoria/19_density_estimation.pdf",
@@ -215,9 +215,7 @@
     "Terzo anno/Fondamenti di analisi dati/Teoria/15_classification.pdf",
     "Terzo anno/Fondamenti di analisi dati/Teoria/14_regression_for_prediction.pdf",
     "Terzo anno/Fondamenti di analisi dati/Teoria/13_predictive_analysis.pdf",
-    "Terzo anno/Fondamenti di analisi dati/Teoria/Lecture 13 - Storytelling with Data.pdf",
     "Terzo anno/Machine Learning/Machine Learning.md",
-    "Secondo anno/Algoritmi/Algoritmi.md",
     "Terzo anno/Fondamenti di analisi dati/Istruzioni parte 1 progetto.md",
     "Primo anno/Algebra lineare/Algebra lineare.md",
     "Screenshot/Screenshot 2026-11-08 110557.png",
