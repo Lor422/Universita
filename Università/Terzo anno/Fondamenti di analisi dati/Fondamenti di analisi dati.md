@@ -897,6 +897,29 @@ Quello che otteniamo dopo l'ATT, è una misura di causalità, che è un fattore 
 
 # 26/11/2026 Lecture 15 parte 1
 
-# 1/12/2026 Lecture 15 parte 2
+# 1/12/2026 Lecture 15 parte 2 e Lecture 16 parte 1
+
+One vs rest: classificatore multi-classe
+
+Se ho un dataset multi-classe con 3 classi diverse, lo posso trasformare in 3 problemi di classificazione binaria.
+Ogni problema singolo mi da un valore di confidenza, e ogni punto lo assegno alla classe col valore massimo dei 3
+
+Classificatori generativi e Naive Bayes
+
+I modelli parametrici tendono a convergere con pochi dati e sono costretto a fare assunzioni sui dati
+
+I modelli discriminativi si concentrano sull'imparare la decision boundary tra le classi, modellano direttamente quindi $\Large \hat y=arg_k max(P(Y=k|X=x))$
+
+I modelli generativi modellano la probabilità congiunta invece, $\Large P(X,Y)$
+
+Usando il teorema di Bayes possiamo utilizzare una tecnica chiamata Maximum a posteriori (MAP) nei modelli generativi
+Possiamo rendere il problema anche quello di massimizzare il prodotto fra la Likelihood e la Prior
+Si chiamano generativi questi modelli perché cerca di studiare la regola che descrive i dati, a differenza dei discriminativi che non fanno alcun ragionamento
+
+Il Prior può rappresentare anche il nostro grado di credenza
+Se non riusciamo a stimarlo, possiamo considerare la probabilità di tutte le classi uniformi
+
+La Likelihood challenge
+
 
 # 3/12/2026
