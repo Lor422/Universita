@@ -895,9 +895,9 @@ Quello che otteniamo dopo l'ATT, è una misura di causalità, che è un fattore 
 
 # 24/11/2026 Lecture 14
 
-# 26/11/2026 Lecture 15 parte 1
+# 26/11/2026 Lecture 15 inizio
 
-# 1/12/2026 Lecture 15 parte 2 e Lecture 16 parte 1
+# 1/12/2026 Lecture 15 fine e Lecture 16 
 
 One vs rest: classificatore multi-classe
 
@@ -922,4 +922,4 @@ Se non riusciamo a stimarlo, possiamo considerare la probabilità di tutte le cl
 La Likelihood challenge
 
 
-# 3/12/2026
+# 3/12/2026 Lecture 17
