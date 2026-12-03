@@ -923,3 +923,7 @@ La Likelihood challenge
 
 
 # 3/12/2026 Lecture 17
+
+Il clustering si tratta di un algoritmo non supervisionato.
+Ci permette di evidenziare gruppi dai dati in modo automatico e data-driven, in modo da evitare i pregiudizi dell'analista. Molto usato nella pipeline di percezione in Machine Learning, per trovare dei vocabolari visuali
+

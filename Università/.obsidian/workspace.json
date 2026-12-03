@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 362.3000183105469,
-    "collapsed": true
+    "width": 362.3000183105469
   },
   "right": {
     "id": "13a777c110ecdf37",
@@ -202,7 +201,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6e0257ace8fcd7b8",
+  "active": "6741813ec72f4113",
   "lastOpenFiles": [
     "Terzo anno/Fondamenti di analisi dati/Teoria/16_generative_classifiers.pdf",
     "Terzo anno/Fondamenti di analisi dati/Fondamenti di analisi dati.md",
