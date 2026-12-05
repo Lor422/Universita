@@ -20,11 +20,21 @@ File prof, prima itinere
 Ho fatto 10/15, la prima itinere vale il 40% del voto
 
 Pdf prima itinere uniti:
-- [[Prima Itinere.pdf]]
+- [[Prima Itinere.pdf]] 367 slide
 
 File prof, seconda itinere
-- [[Lecture 13 - Storytelling with Data.pdf]]
-- [[13_predictive_analysis.pdf]]
+- [[Lecture 13 - Storytelling with Data.pdf]] 57 slide
+- [[13_predictive_analysis.pdf]] 30 slide
+- [[14_regression_for_prediction.pdf]] 33 slide
+- [[15_classification.pdf]] 71 slide
+- [[16_generative_classifiers.pdf]] 20 slide
+- [[17_data_representation.pdf]] 36 slide
+- [[18_clustering.pdf]] 43 slide
+- [[19_density_estimation.pdf]] 27 slide
+- [[20_pca.pdf]] 35 slide
+
+Pdf seconda itinere uniti:
+- [[Seconda Itinere.pdf]] 352 slide
 ## 06/10/2026 Lecture 1
 
 Dati= Sono una collezione di valori ottenuti rispetto a determinate variabili che descrivono un determinato fenomeno  
@@ -878,3 +888,42 @@ Se noi calcoliamo grazie ai valori potenzia gli effetti del trattamento individu
 Se misura la media dell'outcome di due casi diversi, il risultato sarà un'indicazione di correlazione
 
 Quello che otteniamo dopo l'ATT, è una misura di causalità, che è un fattore di BIAS
+
+# 12/11/2026 Storytelling with data
+
+# 17/11/2026 Lecture 13
+
+# 24/11/2026 Lecture 14
+
+# 26/11/2026 Lecture 15 inizio
+
+# 1/12/2026 Lecture 15 fine e Lecture 16 
+
+One vs rest: classificatore multi-classe
+
+Se ho un dataset multi-classe con 3 classi diverse, lo posso trasformare in 3 problemi di classificazione binaria.
+Ogni problema singolo mi da un valore di confidenza, e ogni punto lo assegno alla classe col valore massimo dei 3
+
+Classificatori generativi e Naive Bayes
+
+I modelli parametrici tendono a convergere con pochi dati e sono costretto a fare assunzioni sui dati
+
+I modelli discriminativi si concentrano sull'imparare la decision boundary tra le classi, modellano direttamente quindi $\Large \hat y=arg_k max(P(Y=k|X=x))$
+
+I modelli generativi modellano la probabilità congiunta invece, $\Large P(X,Y)$
+
+Usando il teorema di Bayes possiamo utilizzare una tecnica chiamata Maximum a posteriori (MAP) nei modelli generativi
+Possiamo rendere il problema anche quello di massimizzare il prodotto fra la Likelihood e la Prior
+Si chiamano generativi questi modelli perché cerca di studiare la regola che descrive i dati, a differenza dei discriminativi che non fanno alcun ragionamento
+
+Il Prior può rappresentare anche il nostro grado di credenza
+Se non riusciamo a stimarlo, possiamo considerare la probabilità di tutte le classi uniformi
+
+La Likelihood challenge
+
+
+# 3/12/2026 Lecture 17
+
+Il clustering si tratta di un algoritmo non supervisionato.
+Ci permette di evidenziare gruppi dai dati in modo automatico e data-driven, in modo da evitare i pregiudizi dell'analista. Molto usato nella pipeline di percezione in Machine Learning, per trovare dei vocabolari visuali
+
