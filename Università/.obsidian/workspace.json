@@ -11,10 +11,14 @@
             "id": "707b93c4215dd1f2",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Terzo anno/Fondamenti di analisi dati/Fondamenti di analisi dati.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nuova scheda"
+              "title": "Fondamenti di analisi dati"
             }
           }
         ]
@@ -199,6 +203,9 @@
   },
   "active": "707b93c4215dd1f2",
   "lastOpenFiles": [
+    "Terzo anno/Fondamenti di analisi dati/Istruzioni parte 1 progetto.md",
+    "Terzo anno/Fondamenti di analisi dati/Istruzioni parte 2 progetto.md",
+    "Terzo anno/Fondamenti di analisi dati/parte_2.md",
     "Terzo anno/Fondamenti di analisi dati/Fondamenti di analisi dati.md",
     "Terzo anno/Fondamenti di analisi dati/Il test di Welch.md",
     "Primo anno/Analisi I/Teoria/AppuntiCap1.pdf",
@@ -213,7 +220,6 @@
     "Terzo anno/Fondamenti di analisi dati/Teoria/15_classification.pdf",
     "Terzo anno/Fondamenti di analisi dati/Teoria/14_regression_for_prediction.pdf",
     "Terzo anno/Machine Learning/Machine Learning.md",
-    "Terzo anno/Fondamenti di analisi dati/Istruzioni parte 1 progetto.md",
     "Primo anno/Algebra lineare/Algebra lineare.md",
     "Screenshot/Screenshot 2026-11-08 110557.png",
     "Screenshot/Screenshot 2026-11-08 103511.png",
@@ -244,8 +250,6 @@
     "Secondo anno/Sistemi Operativi.md",
     "Senza nome.canvas",
     "Primo anno/Primo anno.md",
-    "crea un collegamento.md",
-    "2026-10-06.md",
     "Fondamenti.canvas"
   ]
 }

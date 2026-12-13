@@ -7,6 +7,7 @@ Python Tutorial:
 
 Istruzioni per il progetto:
 - [[Istruzioni parte 1 progetto]]
+- [[Istruzioni parte 2 progetto]]
 
 Teoria:
 File prof, prima itinere:
