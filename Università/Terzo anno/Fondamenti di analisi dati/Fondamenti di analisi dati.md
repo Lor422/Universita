@@ -1,12 +1,15 @@
 Link sito Furnari:
 - https://antoninofurnari.github.io/fad-2627/
+
 Python Tutorial:
 - [[lab_02_python_crash_course.pdf]]
 - [[lab_03_python_for_data_science.pdf]]
+
 Istruzioni per il progetto:
 - [[Istruzioni parte 1 progetto]]
+
 Teoria:
-File prof, prima itinere
+File prof, prima itinere:
 - [[01_key_concepts.pdf]] 34 slide
 - [[02_describing_visualizing.pdf]] 54 slide
 - [[03_probability.pdf]] 32 slide
@@ -22,7 +25,7 @@ Ho fatto 10/15, la prima itinere vale il 40% del voto
 Pdf prima itinere uniti:
 - [[Prima Itinere.pdf]] 367 slide
 
-File prof, seconda itinere
+File prof, seconda itinere:
 - [[Lecture 13 - Storytelling with Data.pdf]] 57 slide
 - [[13_predictive_analysis.pdf]] 30 slide
 - [[14_regression_for_prediction.pdf]] 33 slide
@@ -35,6 +38,9 @@ File prof, seconda itinere
 
 Pdf seconda itinere uniti:
 - [[Seconda Itinere.pdf]] 352 slide
+
+Il test di Welch (Non è presente le corso, aggiunto perché l'ho usato nel mio progetto):
+- [[Il test di Welch]]
 ## 06/10/2026 Lecture 1
 
 Dati= Sono una collezione di valori ottenuti rispetto a determinate variabili che descrivono un determinato fenomeno  

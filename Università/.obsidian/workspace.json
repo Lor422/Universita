@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "177ad95699e33913",
+        "id": "abfe8e509f10dd39",
         "type": "tabs",
         "children": [
           {
-            "id": "6e0257ace8fcd7b8",
+            "id": "707b93c4215dd1f2",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Terzo anno/Fondamenti di analisi dati/Fondamenti di analisi dati.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Fondamenti di analisi dati"
+              "title": "Nuova scheda"
             }
           }
         ]
@@ -201,20 +197,21 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6741813ec72f4113",
+  "active": "707b93c4215dd1f2",
   "lastOpenFiles": [
-    "Terzo anno/Fondamenti di analisi dati/Teoria/16_generative_classifiers.pdf",
     "Terzo anno/Fondamenti di analisi dati/Fondamenti di analisi dati.md",
-    "Secondo anno/Algoritmi/Algoritmi.md",
-    "Terzo anno/Fondamenti di analisi dati/Seconda Itinere.pdf",
+    "Terzo anno/Fondamenti di analisi dati/Il test di Welch.md",
+    "Primo anno/Analisi I/Teoria/AppuntiCap1.pdf",
     "Terzo anno/Fondamenti di analisi dati/Prima Itinere.pdf",
+    "Terzo anno/Fondamenti di analisi dati/Seconda Itinere.pdf",
+    "Terzo anno/Fondamenti di analisi dati/Teoria/16_generative_classifiers.pdf",
+    "Secondo anno/Algoritmi/Algoritmi.md",
     "Terzo anno/Fondamenti di analisi dati/Teoria/20_pca.pdf",
     "Terzo anno/Fondamenti di analisi dati/Teoria/19_density_estimation.pdf",
     "Terzo anno/Fondamenti di analisi dati/Teoria/18_clustering.pdf",
     "Terzo anno/Fondamenti di analisi dati/Teoria/17_data_representation.pdf",
     "Terzo anno/Fondamenti di analisi dati/Teoria/15_classification.pdf",
     "Terzo anno/Fondamenti di analisi dati/Teoria/14_regression_for_prediction.pdf",
-    "Terzo anno/Fondamenti di analisi dati/Teoria/13_predictive_analysis.pdf",
     "Terzo anno/Machine Learning/Machine Learning.md",
     "Terzo anno/Fondamenti di analisi dati/Istruzioni parte 1 progetto.md",
     "Primo anno/Algebra lineare/Algebra lineare.md",
