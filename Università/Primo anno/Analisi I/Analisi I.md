@@ -22,3 +22,7 @@ Esercizi:
 - [[esercizicap3parte2.pdf]]
 - [[eserccap4parte1.pdf]]
 - [[eserccap4parte2.pdf]]
+Git Ghirlando:
+- [[Rielaborazione.pdf]]
+- [[Tabella derivate]]
+- [[Teoremi]]
