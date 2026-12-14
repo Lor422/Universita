@@ -26,3 +26,4 @@ Git Ghirlando:
 - [[Rielaborazione.pdf]]
 - [[Tabella derivate]]
 - [[Teoremi]]
+- [[Piano di studio 14 giorni]]
